@@ -1,0 +1,7 @@
+Algorithm,Category,Use_Case,Time_Complexity,Primary_Metric
+FAISS IndexFlatIP,Vector Search,Dense Semantic Retrieval,O(d * N),Cosine Similarity
+Sentence-BERT (MiniLM),NLP Embeddings,Text Vectorization (384-dim),O(L^2),Semantic Similarity
+Random Forest,Supervised Ensemble,Tabular Classification,O(M * N * log N),F1 Score / AUC
+Gradient Boosting (XGBoost),Boosting Ensemble,High Precision Tabular,O(K * d * N),Log Loss / RMSE
+K-Means Clustering,Unsupervised,Customer Segmentation,O(K * N * d * I),Silhouette Score
+Support Vector Machine,Supervised,High-dimensional classification,O(N^2 to N^3),Accuracy

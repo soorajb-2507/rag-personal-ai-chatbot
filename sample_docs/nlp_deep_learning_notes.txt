@@ -1,0 +1,11 @@
+# Deep Learning and Natural Language Processing Overview
+
+Natural Language Processing (NLP) is a subfield of artificial intelligence focused on enabling computers to understand, interpret, and generate human language.
+
+## Key Architectures
+1. Transformer Architecture: Introduced in the landmark 2017 paper 'Attention Is All You Need', transformers rely entirely on self-attention mechanisms to compute representations of input and output without using sequence-aligned RNNs or convolution.
+2. BERT (Bidirectional Encoder Representations from Transformers): Designed to pre-train deep bidirectional representations from unlabeled text by jointly conditioning on both left and right context.
+3. Sentence-Transformers (SBERT): A modification of the pretrained BERT network that uses siamese and triplet network structures to derive semantically meaningful sentence embeddings that can be compared using cosine similarity.
+
+## Vector Search with FAISS
+Facebook AI Similarity Search (FAISS) is a library for efficient similarity search and clustering of dense vectors. It contains algorithms that search in sets of vectors of any size, up to ones that do not fit in RAM. In normalized vector spaces, the inner product (IndexFlatIP) calculates exact Cosine Similarity.
